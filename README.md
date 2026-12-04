@@ -332,3 +332,17 @@ If you find the provided code or models useful for your research, consider citin
 We're looking for **Research Scientists** and **Research Engineers** to
 work on next-generation generative models and the products built on top of
 them. Interested candidates please apply https://jobs.ashbyhq.com/ideogram
+
+
+## Examples
+
+Check out the `examples/` directory for real-world usage:
+
+| Example | Description |
+|---------|-------------|
+| [basic-client](examples/basic-client) | Minimal REST client usage |
+| [spring-boot](examples/spring-boot) | Full Spring Boot integration |
+| [batch-processor](examples/batch-processor) | Async processing with queues |
+| [kubernetes](examples/kubernetes) | Helm chart + manifests |
+
+All examples are runnable: `cd examples/<dir> && ./mvnw spring-boot:run`
